@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Git and GitHub Hands-On Guide</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 20px;
+      background: #f9f9f9;
+      color: #333;
+    }
+    h1, h2 {
+      color: #222;
+    }
+    .step {
+      background: #fff;
+      padding: 15px;
+      margin: 20px 0;
+      border-left: 5px solid #007acc;
+      border-radius: 8px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    pre {
+      background: #272822;
+      color: #f8f8f2;
+      padding: 12px;
+      border-radius: 6px;
+      overflow-x: auto;
+    }
+    code {
+      font-family: monospace;
+      font-size: 14px;
+    }
+    .html-example {
+      background: #f0f0f0;
+      padding: 12px;
+      border-radius: 6px;
+      font-family: monospace;
+      overflow-x: auto;
+    }
+    .note {
+      background: #e7f3ff;
+      padding: 10px;
+      border-left: 4px solid #2196f3;
+      border-radius: 5px;
+      margin-top: 10px;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>🚀 Git and GitHub Hands-On Guide</h1>
+  <p>This guide demonstrates how to create a local Git repository, add a file, commit changes, and push it to GitHub using <b>Git Bash</b>.</p>
+
+  <div class="step">
+    <h2>Step 1: Create a Local Repository</h2>
+    <pre><code>mkdir my-website
+cd my-website
+git init</code></pre>
+  </div>
+
+  <div class="step">
+    <h2>Step 2: Add a Sample HTML File</h2>
+    <pre><code>nano index.html</code></pre>
+    <p>Paste this code inside the editor:</p>
+    <div class="html-example">
+      &lt;!DOCTYPE html&gt;<br>
+      &lt;html&gt;<br>
+      &lt;head&gt;<br>
+      &nbsp;&nbsp;&lt;title&gt;My First Git Project&lt;/title&gt;<br>
+      &lt;/head&gt;<br>
+      &lt;body&gt;<br>
+      &nbsp;&nbsp;&lt;h1&gt;Hello, Git and GitHub!&lt;/h1&gt;<br>
+      &nbsp;&nbsp;&lt;p&gt;This is a sample project created using Git Bash.&lt;/p&gt;<br>
+      &lt;/body&gt;<br>
+      &lt;/html&gt;
+    </div>
+    <div class="note">💡 Save and exit: <b>CTRL+O → Enter → CTRL+X</b></div>
+  </div>
+
+  <div class="step">
+    <h2>Step 3: Stage and Commit</h2>
+    <pre><code>git add index.html
+git commit -m "Add index.html with basic structure"</code></pre>
+  </div>
+
+  <div class="step">
+    <h2>Step 4: Push to GitHub</h2>
+    <ol>
+      <li>Create a new repository on <a href="https://github.com" target="_blank">GitHub</a> named <b>my-website</b></li>
+      <li>Copy the HTTPS URL (example: <code>https://github.com/username/my-website.git</code>)</li>
+      <li>Run these commands:</li>
+    </ol>
+    <pre><code>git branch -M main
+git remote add origin https://github.com/username/my-website.git
+git push -u origin main</code></pre>
+    <div class="note">✅ Done! Your project is now live on GitHub.</div>
+  </div>
+
+</body>
+</html>
